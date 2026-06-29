@@ -1,0 +1,22 @@
+{
+  "platforms": {
+    "dataannotation": {
+      "url": "https://www.dataannotation.tech/",
+      "timeout": 30000,
+      "check_interval_seconds": 600
+    },
+    "outlier": {
+      "url": "https://outlier.ai/",
+      "timeout": 30000,
+      "check_interval_seconds": 900
+    }
+  },
+  "browser": {
+    "headless": false,
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  },
+  "logging": {
+    "level": "INFO",
+    "log_file": "Q:\\Projects\\FreeLLM\\earning_bot\\logs\\bot.log"
+  }
+}
